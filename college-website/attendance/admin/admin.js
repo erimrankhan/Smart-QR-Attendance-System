@@ -6,7 +6,7 @@
 window.BACKEND_API_URL = window.API_BASE_URL || 
     (window.location.protocol.startsWith('http') 
         ? window.location.origin 
-        : "http://localhost:5000");
+        : "http://localh0st:5000");
 
 var BASE_SERVER_URL = window.BACKEND_API_URL;
 window.ADMIN_API_BASE_URL = window.ADMIN_API_BASE_URL || `${BASE_SERVER_URL}/api/admin`;
